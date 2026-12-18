@@ -1,8 +1,8 @@
 class Rifo < Formula
   desc "Tiling window manager for macOS"
   homepage "https://github.com/AmaneKai/rifo"
-  url "https://github.com/AmaneKai/rifo/archive/refs/tags/v0.0.1.tar.gz"
-  sha256 "ef671097239c290e55ba48a23aa214c6bc4986ba416562b7abe3bea22a3dd02b"
+  url "https://github.com/AmaneKai/rifo/archive/refs/tags/v0.0.2.tar.gz"
+  sha256 "eef936a4857e97b30cae5a6b8d97c30b2e5ca8ab4aa36f61555142f4706c2e8c"
   license "MIT"
 
   depends_on macos: :tahoe
