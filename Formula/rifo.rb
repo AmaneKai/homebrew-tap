@@ -1,8 +1,8 @@
 class Rifo < Formula
   desc "Tiling window manager for macOS"
   homepage "https://github.com/AmaneKai/rifo"
-  url "https://github.com/AmaneKai/rifo/archive/refs/tags/v0.0.2.tar.gz"
-  sha256 "eef936a4857e97b30cae5a6b8d97c30b2e5ca8ab4aa36f61555142f4706c2e8c"
+  url "https://github.com/AmaneKai/rifo/archive/refs/tags/v0.0.3.tar.gz"
+  sha256 "b04b9a060468173d8cc47ff839345b7f8ed040f5904f1ecbea1a6bc8eaa466f5"
   license "MIT"
 
   depends_on macos: :tahoe
@@ -16,7 +16,7 @@ class Rifo < Formula
     cp "Bundle/Info.plist", app/"Info.plist"
     cp "Bundle/Rifo.icns", app/"Resources/Rifo.icns"
     cp ".build/release/rifo", app/"MacOS/rifo"
-    system "codesign", "--force", "--sign", "-", "--identifier", "dev.rifo", prefix/"Rifo.app"
+    system "codesign", "--force", "--options", "runtime", "--sign", "-", "--identifier", "dev.rifo", prefix/"Rifo.app"
 
     bin.install_symlink app/"MacOS/rifo"
   end
